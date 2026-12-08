@@ -1,0 +1,15 @@
+{
+  ".claude/settings.local.json": {
+    "mtime": 1796723104.0485814,
+    "seen": 1796723111.986103,
+    "ast_hash": "2fdf5acf2e1f20c0aec2abec7848e0d4",
+    "semantic_hash": "2fdf5acf2e1f20c0aec2abec7848e0d4",
+    "ast_empty": true
+  },
+  "src/main.cpp": {
+    "mtime": 1796722933.9340875,
+    "seen": 1796723111.986103,
+    "ast_hash": "458cdb026b66184113305f8ad336d601",
+    "semantic_hash": "458cdb026b66184113305f8ad336d601"
+  }
+}

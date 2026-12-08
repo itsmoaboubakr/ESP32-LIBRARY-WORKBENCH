@@ -1,0 +1,37 @@
+{
+  "communities": {
+    "0": [
+      "arduino",
+      "src_main",
+      "src_main_loop"
+    ],
+    "1": [
+      "src_main_myfunction",
+      "src_main_setup"
+    ]
+  },
+  "cohesion": {
+    "0": 0.6666666666666666,
+    "1": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_main_myfunction",
+      "label": "myFunction()",
+      "degree": 2
+    },
+    {
+      "id": "src_main_setup",
+      "label": "setup()",
+      "degree": 2
+    }
+  ],
+  "surprises": [],
+  "questions": [
+    {
+      "type": "no_signal",
+      "question": null,
+      "why": "Not enough signal to generate questions. This usually means the corpus has no AMBIGUOUS edges, no bridge nodes, no INFERRED relationships, and all communities are tightly cohesive. Add more files or run with --mode deep to extract richer edges."
+    }
+  ]
+}
