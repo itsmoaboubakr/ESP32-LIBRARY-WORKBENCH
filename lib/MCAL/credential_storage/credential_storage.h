@@ -15,6 +15,13 @@ public:
     bool getString(const char* key, char* out, size_t max_len);
     // Set a string in NVS
     bool setString(const char* key, const char* value);
+    // Typed helpers
+    int32_t getInt32(const char* key, int32_t defaultVal = 0);
+    bool setInt32(const char* key, int32_t value);
+    float getFloat(const char* key, float defaultVal = 0.0f);
+    bool setFloat(const char* key, float value);
+    bool getBool(const char* key, bool defaultVal = false);
+    bool setBool(const char* key, bool value);
     // Clear all stored keys
     void clearAll();
 
